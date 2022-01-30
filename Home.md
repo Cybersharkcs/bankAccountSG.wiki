@@ -22,7 +22,7 @@ This project has been developped with the frameworks springboot, lombok, swagger
 
 To install lombok, please see this page https://projectlombok.org/setup/eclipse
 
-I have done the UML diagram with drawio to modelize the problem. It can be opened at the root of the project.
+I have done the UML diagram with https://app.diagrams.net/ to modelize the problem. The filename is at the root of the project bankaccount.drawio.
 
-To run the tests, you need to run the file KarateTests.java
+To run the tests, you need to run the file KarateTests.java and the features are in the folder test/AccountRS.feature
 
