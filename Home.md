@@ -1,0 +1,28 @@
+Welcome to the bankAccountSG wiki!
+
+This project is a solution for the bank account kata proposed by SG CIB
+
+User Stories
+·       US 1:
+In order to save money
+As a bank client
+I want to make a deposit in my account
+
+·       US 2:
+In order to retrieve some or all of my savings
+As a bank client
+I want to make a withdrawal from my account
+
+·       US 3:
+In order to check my operations
+As a bank client
+I want to see the history (operation, date, amount, balance) of my operations
+
+This project has been developped with the frameworks springboot, lombok, swagger and karate test.
+
+To install lombok, please see this page https://projectlombok.org/setup/eclipse
+
+I have done the UML diagram with drawio to modelize the problem. It can be opened at the root of the project.
+
+To run the tests, you need to run the file KarateTests.java
+
