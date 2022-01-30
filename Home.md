@@ -26,5 +26,7 @@ I have done the UML diagram with https://app.diagrams.net/ to modelize the probl
 
 To inspect the database run the file BankAccountExposition.java and go to http://localhost:8080/h2 with url jdbc:h2:mem:testdb, user:sa, passsword:password
 
+To see the documentation follow this link http://localhost:8080/swagger-ui.html
+
 To run the tests, you need to run the file KarateTests.java and the features are in the folder test/AccountRS.feature
 
